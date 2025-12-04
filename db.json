@@ -1,0 +1,40 @@
+{
+  "blogs": [
+    {
+      "id": "1764790854902",
+      "category": "Technology",
+      "title": "Introduction to React Hooks",
+      "blogger_name": "John Doe",
+      "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800&h=400&fit=crop",
+      "description": "React Hooks revolutionized the way we write React components. In this comprehensive guide, we'll explore useState, useEffect, and custom hooks to help you master modern React development.",
+      "createdAt": "2024-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "1764790804536",
+      "category": "Sports",
+      "title": "The Rise of eSports",
+      "blogger_name": "Sarah Smith",
+      "image": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800&h=400&fit=crop",
+      "description": "eSports has become a billion-dollar industry with millions of fans worldwide. Discover how competitive gaming evolved from basement tournaments to sold-out arenas and what the future holds.",
+      "createdAt": "2024-12-02T14:30:00.000Z"
+    },
+    {
+      "id": "1764790855478",
+      "category": "Health",
+      "title": "Benefits of Morning Meditation",
+      "blogger_name": "Emma Wilson",
+      "image": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&h=400&fit=crop",
+      "description": "Starting your day with meditation can transform your life. Learn about the scientific benefits, practical techniques, and how just 10 minutes each morning can reduce stress and improve focus.",
+      "createdAt": "2024-12-03T08:15:00.000Z"
+    },
+    {
+      "category": "Sports",
+      "title": "Test",
+      "blogger_name": "Test",
+      "image": "https://picsum.photos/200/300",
+      "description": "Testing",
+      "id": "1764790855446",
+      "createdAt": "2025-12-03T19:40:55.446Z"
+    }
+  ]
+}
